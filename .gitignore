@@ -14,3 +14,12 @@
 
 # Local notebook-authoring instructions
 /Agents.md
+psa/s08_video/01_same_auc.png
+psa/s08_video/02_log_loss.png
+psa/s08_video/03_brier.png
+psa/s08_video/04_reliability_honest.png
+psa/s08_video/05_reliability_worrier.png
+psa/s08_video/06_reliability_dramatic.png
+psa/s08_video/07_expected_counts.png
+psa/s08_video/08_decision_cost.png
+psa/s08_video/SCRIPT.md
